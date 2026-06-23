@@ -2,3 +2,6 @@
 
 ## Module 1 Homework
 See 01-agentic-rag
+
+## Module 2 Homework
+See 02-vector-search
