@@ -5,3 +5,6 @@ See 01-agentic-rag
 
 ## Module 2 Homework
 See 02-vector-search
+
+## Module 4 Homework
+See 04-evaluation
