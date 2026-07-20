@@ -8,3 +8,6 @@ See 02-vector-search
 
 ## Module 4 Homework
 See 04-evaluation
+
+## Module 6 Homework
+See 06-monitoring
